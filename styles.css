@@ -1,0 +1,353 @@
+.ask-my-notes-view {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.ask-my-notes-header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ask-my-notes-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ask-my-notes-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ask-my-notes-title span {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.ask-my-notes-title-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ask-my-notes-session-name {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.ask-my-notes-brand-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.ask-my-notes-brand-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ask-my-notes-brand-icon.is-inline {
+  width: 20px;
+  height: 20px;
+}
+
+.ask-my-notes-history-panel {
+  position: absolute;
+  top: 48px;
+  right: 8px;
+  width: 280px;
+  max-height: 320px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+  padding: 12px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.ask-my-notes-history-panel.is-hidden {
+  display: none;
+}
+
+.ask-my-notes-history-panel.is-visible {
+  display: block;
+}
+
+.ask-my-notes-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ask-my-notes-history-item {
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 8px 10px;
+  background: var(--background-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  cursor: pointer;
+  position: relative;
+}
+
+.ask-my-notes-history-item.is-active {
+  border-color: var(--interactive-accent);
+}
+
+.ask-my-notes-history-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ask-my-notes-history-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.ask-my-notes-history-delete {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.6;
+  padding: 2px;
+}
+
+.ask-my-notes-history-delete svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ask-my-notes-message-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 4px;
+}
+
+.ask-my-notes-bubble {
+  max-width: 100%;
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: var(--background-secondary);
+}
+
+.ask-my-notes-bubble.is-user {
+  align-self: flex-end;
+}
+
+.ask-my-notes-bubble-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+  user-select: text;
+}
+
+.ask-my-notes-bubble-context {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  user-select: text;
+}
+
+.ask-my-notes-bubble-body {
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+}
+
+.ask-my-notes-bubble-error {
+  font-size: 12px;
+  color: var(--color-red);
+}
+
+.ask-my-notes-bubble-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ask-my-notes-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.1s ease, background 0.1s ease;
+  user-select: none;
+}
+
+.ask-my-notes-icon-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+.ask-my-notes-icon-btn:hover {
+  transform: translateY(-1px);
+  background: var(--background-primary);
+}
+
+.ask-my-notes-icon-btn.is-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.ask-my-notes-pill {
+  background-color: var(--background-modifier-border);
+  border-radius: 999px;
+  padding: 3px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.ask-my-notes-pill button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.ask-my-notes-composer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.ask-my-notes-input-shell {
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 28px;
+  padding: 18px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--background-primary);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.ask-my-notes-inline-context {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-height: 80px;
+  overflow-y: auto;
+  padding-bottom: 4px;
+}
+
+.ask-my-notes-textarea {
+  width: 100%;
+  border: none !important;
+  background: transparent;
+  resize: none;
+  min-height: 110px;
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 15px;
+  line-height: 1.5;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 0;
+  color: var(--text-normal);
+}
+
+.ask-my-notes-textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.ask-my-notes-textarea.is-disabled {
+  opacity: 0.4;
+}
+
+.ask-my-notes-input-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.ask-my-notes-footer-label {
+  white-space: nowrap;
+}
+
+.ask-my-notes-model-select {
+  flex: 1;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(0, 0, 0, 0.03);
+  padding: 6px 14px;
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ask-my-notes-send-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.08);
+  color: rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.ask-my-notes-send-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ask-my-notes-send-button.is-disabled {
+  background: rgba(0, 0, 0, 0.05);
+  color: rgba(0, 0, 0, 0.25);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.ask-my-notes-send-button.is-ready {
+  background: #111;
+  color: #fff;
+}
+
+.ask-my-notes-send-button.is-stop {
+  background: #111;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .ask-my-notes-session-list {
+    flex-wrap: wrap;
+  }
+
+  .ask-my-notes-send-button {
+    right: 16px;
+    bottom: 16px;
+  }
+}

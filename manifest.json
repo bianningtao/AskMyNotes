@@ -1,0 +1,10 @@
+{
+  "id": "ask-my-notes",
+  "name": "Ask My Notes",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Side panel Q&A assistant that lets you mention files and folders as context for LLM answers.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
